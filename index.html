@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 600px;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: #f0f4f8;
+      }
+
+      .container {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        color: #2c3e50;
+      }
+
+      .input-section {
+        margin-bottom: 20px;
+        display: flex;
+        gap: 10px;
+      }
+
+      input {
+        flex: 1;
+        padding: 10px;
+        border: 2px solid #ddd;
+        border-radius: 5px;
+        font-size: 16px;
+      }
+
+      button {
+        padding: 10px 20px;
+        background-color: #3498db;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      button:hover {
+        background-color: #2980b9;
+      }
+
+      .delete-btn {
+        background-color: #e74c3c;
+        padding: 5px 10px;
+        font-size: 14px;
+      }
+
+      .delete-btn:hover {
+        background-color: #c0392b;
+      }
+
+      .tasks-list {
+        margin: 20px 0;
+      }
+
+      .task-item {
+        padding: 10px;
+        margin: 10px 0;
+        background-color: #f8f9fa;
+        border-left: 4px solid #3498db;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .empty-message {
+        text-align: center;
+        color: #95a5a6;
+        padding: 20px;
+      }
+
+      .stats {
+        background-color: #ecf0f1;
+        padding: 15px;
+        border-radius: 5px;
+        margin-top: 20px;
+        text-align: center;
+      }
+
+      .stats p {
+        margin: 5px 0;
+        color: #2c3e50;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>📝 My Todo List</h1>
+
+      <div class="input-section">
+        <input type="text" id="taskInput" placeholder="Add a new task..." />
+        <button onclick="addTask()">Add</button>
+      </div>
+
+      <div class="tasks-list" id="tasksList">
+        <p class="empty-message">No tasks yet. Add one above!</p>
+      </div>
+
+      <div class="stats" id="stats">
+        <p>Total Tasks: <strong>0</strong></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
